@@ -7,4 +7,4 @@ dependencies:
   mcp: []
 includes: auto
 scripts:
-  verify: "apm compile --validate --local-only"
+  verify: "apm pack --dry-run"

@@ -89,7 +89,7 @@ apm install hansonkim/agent-skills
 For local development:
 
 ```bash
-apm compile --validate --local-only
+apm pack --dry-run
 ```
 
 ## Skill Design Rules
