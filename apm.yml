@@ -1,0 +1,10 @@
+name: agent-skills
+version: 1.0.0
+description: Portable AI agent skills that are not tied to a single runtime.
+author: Hanson Kim
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts:
+  verify: "apm compile --validate --local-only"

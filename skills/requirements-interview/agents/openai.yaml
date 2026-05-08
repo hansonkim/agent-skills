@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Interview"
+  short_description: "Impact-framed requirements discovery"
+  default_prompt: "Use $requirements-interview to clarify this request into a PRD before implementation."
