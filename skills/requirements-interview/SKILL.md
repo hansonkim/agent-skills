@@ -17,6 +17,7 @@ Do:
 - Maintain an editable Interview Ledger during the interview.
 - Produce or update a PRD or brief, ADR candidates, and a handoff contract.
 - Preserve unresolved items as open questions instead of guessing.
+- Run a convergence check before closing the interview.
 
 Do not:
 - Implement code, execute tasks, schedule work, or call `/goal`.
@@ -69,7 +70,16 @@ Do not:
      clear, show a short checkpoint summary and ask whether to continue deeper.
    - Do not wait until the end to reveal accumulated requirements.
 
-7. **Close with artifacts**
+7. **Run the convergence check**
+   - Check whether the ledger has converged into a coherent requirements
+     ontology before closing.
+   - Do not invent a numeric ontology similarity score. If no real ontology
+     comparison tool exists, use the qualitative convergence gate in
+     [convergence-check.md](references/convergence-check.md).
+   - Continue interviewing if the latest answer creates new high-impact
+     questions, unresolved conflicts, or blocking open questions.
+
+8. **Close with artifacts**
    - Write or update the PRD/brief using [prd-template.md](references/prd-template.md).
    - Write ADR candidates using
      [adr-candidates-template.md](references/adr-candidates-template.md).
@@ -108,6 +118,9 @@ End the interview only when all are true:
 - High-impact data, security, operational, cost, and schedule constraints are
   either confirmed or listed as open questions.
 - Key decisions, assumptions, rejected alternatives, and impacts are recorded.
+- The convergence check is `converged`: no material conflicts remain, no new
+  high-impact question was introduced by the last answer, and every blocking
+  open question has an owner and next decision point.
 - A handoff contract tells future agents what to read and preserve.
 
 ## Follow-Up Routing

@@ -62,8 +62,11 @@ For each material decision:
 Close only after:
 - the ledger is coherent
 - PRD/brief is traceable to ledger IDs
+- the convergence check is `converged`
 - ADR candidates are captured
 - handoff contract tells future agents what to read and preserve
+
+See [convergence-check.md](convergence-check.md) before closing the interview.
 
 ## Impact Frame Pattern
 

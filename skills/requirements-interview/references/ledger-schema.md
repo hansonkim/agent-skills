@@ -23,6 +23,7 @@ accepted technical/domain terms in English when that is clearer.
 - 마지막 조정 시각:
 - 마지막 조정자:
 - 체크섬 메모:
+- 수렴 상태: not-checked | converged | continue
 
 ## 현재 얼개
 - 목표:
@@ -78,6 +79,15 @@ accepted technical/domain terms in English when that is clearer.
 - 결정 ID:
 - ADR이 필요할 수 있는 이유:
 - 시점: before implementation | before PR | after implementation
+
+## 수렴 점검
+- 판정: not-checked | converged | continue
+- 원장 일관성:
+- PRD 추적성:
+- 새 고영향 질문:
+- 차단성 미결 질문:
+- 사용자 확인:
+- 계속 인터뷰해야 하는 이유:
 
 ## 변경 기록
 - <timestamp> <actor>: <changed item IDs and summary>
